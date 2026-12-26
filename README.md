@@ -1,14 +1,13 @@
 # Ashutosh Mishra
 
-**Founder, Wee-connect | Project Management & Operations, Mumbai**
+**Founder, Wee-connect**
 
-I work at the intersection of the creator economy, product and operations — building Wee-connect and bringing structure to how creators, brands and agencies work together.
+Building Wee-connect for the creator economy — focused on how creators, brands and agencies discover, connect and collaborate.
 
 ## Focus areas
 
 - **Creator economy** — understanding what creators, brands and agencies need to collaborate well
 - **Product** — turning real-world workflows into clear, usable product experiences
-- **Operations & project management** — planning, coordination and delivery that keep teams moving
 
 ## Connect
 
@@ -16,4 +15,4 @@ I work at the intersection of the creator economy, product and operations — bu
 - GitHub: [@ashutosh-ui](https://github.com/ashutosh-ui)
 - Location: Mumbai, India
 
-Open to conversations around the creator economy, product building and operations.
+Open to conversations around Wee-connect and the creator economy.
