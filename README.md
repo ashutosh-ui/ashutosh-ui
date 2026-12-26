@@ -1,16 +1,19 @@
-## Hi there 👋
+# Ashutosh Mishra
 
-<!--
-**ashutosh-ui/ashutosh-ui** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Founder, Wee-connect | Project Management & Operations, Mumbai**
 
-Here are some ideas to get you started:
+I work at the intersection of the creator economy, product and operations — building Wee-connect and bringing structure to how creators, brands and agencies work together.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Focus areas
+
+- **Creator economy** — understanding what creators, brands and agencies need to collaborate well
+- **Product** — turning real-world workflows into clear, usable product experiences
+- **Operations & project management** — planning, coordination and delivery that keep teams moving
+
+## Connect
+
+- LinkedIn: [Ashutosh Mishra](https://www.linkedin.com/in/ashutosh-mishra01/)
+- GitHub: [@ashutosh-ui](https://github.com/ashutosh-ui)
+- Location: Mumbai, India
+
+Open to conversations around the creator economy, product building and operations.
